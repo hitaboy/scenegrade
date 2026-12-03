@@ -58,8 +58,8 @@ importers:
   packages/core:
     dependencies:
       '@mediabunny/prores':
-        specifier: ^1.66.4
-        version: 1.66.4(mediabunny@1.66.4)
+        specifier: ^1.66.5
+        version: 1.66.5(mediabunny@1.66.4)
       '@scenegrade/exr-wasm':
         specifier: workspace:*
         version: link:../exr-wasm
@@ -264,8 +264,8 @@ packages:
     resolution: {integrity: sha512-6QEf6yqFbETdwGITKq57aYoPfX/3K8XFNwsAlx0C1M7o8cb79sv1M3w+tWuWvIcSbNqrLF7OD7YpZMVVz335hQ==}
     engines: {node: '>=20.0.0'}
 
-  '@mediabunny/prores@1.66.4':
-    resolution: {integrity: sha512-XpIQV9gDiHkK91RfyaBgp3BQtju1dQJLZ9IyeGFLmaxLE/GLHncWoYeLettI4Ugf2YNSw4ZTD98KT24Y0oaU4A==}
+  '@mediabunny/prores@1.66.5':
+    resolution: {integrity: sha512-uOctEx7htzrc8SY/9vmOfCBn7vejiKivqDvZ6bYduIu7oHBKXeKHKY7clyFl0j+LmbUIuKmNBv3Iqlmeow9G+Q==}
     peerDependencies:
       mediabunny: ^1.49.0
 
@@ -1068,7 +1068,7 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
 
-  '@mediabunny/prores@1.66.4(mediabunny@1.66.4)':
+  '@mediabunny/prores@1.66.5(mediabunny@1.66.4)':
     dependencies:
       mediabunny: 1.66.4
       turbores: 1.2.6
