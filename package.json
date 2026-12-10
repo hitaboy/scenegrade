@@ -20,8 +20,8 @@
     "bake:check": "uv run --python 3.12 --with numpy python tools/ocio-bake/check_reproducible.py"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "prettier": "^3.10.1",
+    "@changesets/cli": "^3.1.0",
+    "prettier": "^3.10.2",
     "prettier-plugin-svelte": "^4.2.0",
     "typescript": "~6.0.3"
   }
