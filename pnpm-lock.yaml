@@ -58,8 +58,8 @@ importers:
   packages/core:
     dependencies:
       '@mediabunny/prores':
-        specifier: ^1.66.4
-        version: 1.66.4(mediabunny@1.66.4)
+        specifier: ^1.66.7
+        version: 1.66.7(mediabunny@1.66.4)
       '@scenegrade/exr-wasm':
         specifier: workspace:*
         version: link:../exr-wasm
@@ -264,8 +264,8 @@ packages:
     resolution: {integrity: sha512-6QEf6yqFbETdwGITKq57aYoPfX/3K8XFNwsAlx0C1M7o8cb79sv1M3w+tWuWvIcSbNqrLF7OD7YpZMVVz335hQ==}
     engines: {node: '>=20.0.0'}
 
-  '@mediabunny/prores@1.66.4':
-    resolution: {integrity: sha512-XpIQV9gDiHkK91RfyaBgp3BQtju1dQJLZ9IyeGFLmaxLE/GLHncWoYeLettI4Ugf2YNSw4ZTD98KT24Y0oaU4A==}
+  '@mediabunny/prores@1.66.7':
+    resolution: {integrity: sha512-LT3s1JHoTQGe+NuJ1nZpLdt59g9JsY+4KMs5SB/b9kzvgMoL1ZrBFjo9U3+nxLqK2cqPl2HYTDX9zk2NJp6ghw==}
     peerDependencies:
       mediabunny: ^1.49.0
 
@@ -783,8 +783,8 @@ packages:
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
 
-  turbores@1.2.6:
-    resolution: {integrity: sha512-8VYogWTSNe6UgPJDhhvqpVmAUb2+HEd4i6xwny5vGzumeVVeooZrDYvCqHW325BgfmRBjwdDx5Dt9SmUwQGP9Q==}
+  turbores@1.2.7:
+    resolution: {integrity: sha512-B+Bz9lDmW+UEaMkL3kZ9lSecP4izAGbJjB/d+a95FZHqLUeuKwpZ817AExDEC3u5v9kSusDuJXvxogwOhJZtHw==}
 
   typescript@6.0.3:
     resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
@@ -1068,10 +1068,10 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
 
-  '@mediabunny/prores@1.66.4(mediabunny@1.66.4)':
+  '@mediabunny/prores@1.66.7(mediabunny@1.66.4)':
     dependencies:
       mediabunny: 1.66.4
-      turbores: 1.2.6
+      turbores: 1.2.7
 
   '@napi-rs/wasm-runtime@1.2.6(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)':
     dependencies:
@@ -1479,7 +1479,7 @@ snapshots:
   tslib@2.9.1:
     optional: true
 
-  turbores@1.2.6:
+  turbores@1.2.7:
     optionalDependencies:
       '@rollup/rollup-linux-x64-gnu': 4.62.1
 
